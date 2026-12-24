@@ -40,7 +40,7 @@
                 <div>
                     <ul class="flex gap-x-10 items-center" id="containerMenu">
                         <li>
-                            <a href="#"><img src="./images/logo/logo.png" alt="" class="w-[73px] h-[48px]" /></a>
+                            <a href="index.html"><img src="./images/logo/logo.png" alt="" class="w-[73px] h-[48px]" /></a>
                         </li>
                         <!--! rendered from js -->
                     </ul>
@@ -74,28 +74,25 @@
             <!--? START breadcrumb  -->
             <section class="flex items-center gap-x-3 border border-primaryColor shadow shadow-primaryColor p-2 rounded-lg bg-white mt-10">
                 <div>
-                    <a href="#" class="py-2 px-2.5 rounded-lg bg-slate-200 text-slate-500 block"><i class="fas fa-home"></i></a>
+                    <a href="index.html" aria-label="خانه" class="py-2 px-2.5 rounded-lg bg-slate-200 text-slate-500 block"><i class="fas fa-home"></i></a>
                 </div>
                 <ul class="flex gap-x-1 items-center">
                     <li>
-                        <a href="#" class="flex items-center">
+                        <a href="index.html" class="flex items-center">
                             خانه
                             <i class="fas fa-angle-left px-1"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="#" class="flex items-center">
-                            آموزش برنامه نویسی فرانت اند
-                            <i class="fas fa-angle-left px-1"></i>
-                        </a>
+                        <a id="courseBreadcrumbCategory" href="index.html#coursesContainer" class="flex items-center">دوره‌ها</a>
                     </li>
-                    <li><a href="#" class="flex items-center">دوره متخصص جاوا اسکریپت </a></li>
+                    <li><span id="courseBreadcrumbTitle" aria-current="page"></span></li>
                 </ul>
             </section>
             <!--? FINISH breadcrumb  -->
 
             <!--? START data course -->
-            <section class="flex justify-between gap-x-10">
+            <section id="courseOverview" class="flex justify-between gap-x-10">
                 <div class="w-1/2 flex flex-col justify-between">
                     <div class="flex flex-col gap-y-5">
                         <div class="pt-2">
@@ -466,7 +463,7 @@
                         <ul class="flex flex-col gap-y-3 footerItemContainer">
                             <li><a href="#">قوانین و مقررات</a></li>
                             <li><a href="#"> ارسال تیکت </a></li>
-                            <li><a href="#"> تمام دوره ها </a></li>
+                            <li><a href="index.html#coursesContainer"> تمام دوره ها </a></li>
                         </ul>
                     </div>
                 </section>
@@ -476,10 +473,10 @@
                     </div>
                     <div class="text-[16.5px]">
                         <ul class="flex flex-col gap-y-3 footerItemContainer">
-                            <li><a href="#"> آموزش پایتون</a></li>
-                            <li><a href="#"> آموزش HTML </a></li>
-                            <li><a href="#"> آموزش CSS </a></li>
-                            <li><a href="#"> آموزش جاوااسکریپت </a></li>
+                            <li><a href="category.html?cat=py"> آموزش پایتون</a></li>
+                            <li><a href="course.html?name=html"> آموزش HTML </a></li>
+                            <li><a href="course.html?name=css-course"> آموزش CSS </a></li>
+                            <li><a href="course.html?name=js-20-lib"> آموزش جاوااسکریپت </a></li>
                         </ul>
                     </div>
                 </section>

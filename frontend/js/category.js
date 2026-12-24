@@ -3,7 +3,7 @@ import {
    createHtmlTemplate,
    sortingCoursesInCategoryPage,
 } from './funcs/shared.js';
-import { sweetAlert, searchInArray } from './funcs/utils.js';
+import { searchInArray } from './funcs/utils.js';
 
 window.addEventListener('load', function () {
    const containerCategoryCoursesGrid = document.querySelector('#containerCategoryCoursesGrid');
@@ -32,13 +32,8 @@ window.addEventListener('load', function () {
             containerCategoryCoursesRow
          );
       } else {
-         sweetAlert(
-            'دوره ای در این دسته وجود ندارد',
-            'دسته بندی دیگری را انتخاب کنید',
-            'error',
-            () => (location.href = 'index.html'),
-            'باشه'
-         );
+         containerCategoryCoursesGrid.textContent = 'دوره‌ای در این دسته وجود ندارد.';
+         return;
       }
 
       // click the showType buttons
